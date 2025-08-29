@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Rolex Watch",
+    "description": "Classic 1960s Rolex Submariner in excellent condition with original parts.",
+    "currentBidPrice": 12500.00,
+    "timeLeft": "3d 4h",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co/dsK506Bc/s-l1200.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Antique Wooden Desk",
+    "description": "Handcrafted oak desk from the early 1900s, restored to pristine condition.",
+    "currentBidPrice": 950.00,
+    "timeLeft": "1d 12h",
+    "bidsCount": 9,
+    "image": "https://i.ibb.co/TMmsMs86/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "title": "2020 MacBook Pro 16\"",
+    "description": "Lightly used MacBook Pro with Apple M1 chip, 16GB RAM, 512GB SSD.",
+    "currentBidPrice": 1450.00,
+    "timeLeft": "5h 33m",
+    "bidsCount": 27,
+    "image": "https://i.ibb.co/nNGVqxmq/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Signed First Edition Book",
+    "description": "First edition of 'To Kill a Mockingbird' signed by Harper Lee.",
+    "currentBidPrice": 3200.00,
+    "timeLeft": "7d 0h",
+    "bidsCount": 12,
+    "image": "https://i.ibb.co/NnZ42jdL/Bid5-min.png"
+  },
+  {
+    "id": 5,
+    "title": "Electric Mountain Bike",
+    "description": "Powerful all-terrain e-bike with 750W motor and 40-mile range.",
+    "currentBidPrice": 2100.00,
+    "timeLeft": "2d 8h",
+    "bidsCount": 33,
+    "image": "https://i.ibb.co/nMpSWb9R/Whyte-E-Lyte-150-Works-lightweight-electric-mountain-bike-21.jpg"
+  },
+  {
+    "id": 6,
+    "title": "4K Drone with Camera",
+    "description": "High-definition drone with 4K video, GPS tracking, and obstacle avoidance.",
+    "currentBidPrice": 620.00,
+    "timeLeft": "18h 15m",
+    "bidsCount": 22,
+    "image": "https://i.ibb.co/bj3k0LKt/istockphoto-911190112-612x612.jpg"
+  },
+  {
+    "id": 7,
+    "title": "PlayStation 5 Console",
+    "description": "Brand new PS5 with one controller and digital edition game bundle.",
+    "currentBidPrice": 670.00,
+    "timeLeft": "6h 45m",
+    "bidsCount": 45,
+    "image": "https://i.ibb.co/0yZpHycL/playstation-5-pro-console-30th-anniversary-limited-edition-b-h58z.jpg"
+  },
+  {
+    "id": 7,
+    "title": "PlayStation 5 Console",
+    "description": "Brand new PS5 with one controller and digital edition game bundle.",
+    "currentBidPrice": 670.00,
+    "timeLeft": "6h 45m",
+    "bidsCount": 45,
+    "image": "https://i.ibb.co/0yZpHycL/playstation-5-pro-console-30th-anniversary-limited-edition-b-h58z.jpg"
+  }
+]
